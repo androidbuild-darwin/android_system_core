@@ -16,7 +16,9 @@
 
 #include "libdebuggerd/utility_host.h"
 
+#if defined(__linux__)
 #include <sys/prctl.h>
+#endif
 
 #include <charconv>
 #include <limits>
